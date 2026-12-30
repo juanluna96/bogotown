@@ -1,0 +1,12 @@
+# Desarrollo: docker compose up  →  http://localhost:8000
+name: bogotown
+
+services:
+  juego:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "8000:80"
+    volumes:
+      - ./dist:/usr/share/nginx/html:ro
